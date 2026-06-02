@@ -1,0 +1,250 @@
+[gd_scene format=3 uid="uid://6gl0wndj8g5s"]
+
+[ext_resource type="PackedScene" uid="uid://bmb225s8678a0" path="res://ore_mining_scene.tscn" id="1_1oj5k"]
+[ext_resource type="Script" uid="uid://c7cvj520ip7r6" path="res://main_game.gd" id="1_yx7mw"]
+[ext_resource type="Texture2D" uid="uid://cgvtfid2xgwcu" path="res://Asset/ChatGPT Image 2026년 5월 28일 오전 03_39_37.png" id="2_dugkq"]
+[ext_resource type="Texture2D" uid="uid://bk2knnt0istr0" path="res://Asset/exhibition_stand_alpha_clean_full.png" id="3_2pltu"]
+[ext_resource type="Script" uid="uid://d1v6hx3ighr4u" path="res://display_stand_1.gd" id="4_2pltu"]
+[ext_resource type="PackedScene" uid="uid://dpxrrpaila300" path="res://artifact_digging_scene.tscn" id="4_6bm6p"]
+[ext_resource type="Script" uid="uid://bvg6s7myoaieq" path="res://display_stand_2.gd" id="5_4srsv"]
+[ext_resource type="Script" uid="uid://bb8ttrro4a7m5" path="res://display_stand_3.gd" id="6_mf81u"]
+[ext_resource type="Texture2D" uid="uid://d06outf06bjyj" path="res://Asset/ChatGPT Image 2026년 6월 2일 오전 06_56_40.png" id="7_02kkc"]
+[ext_resource type="Script" uid="uid://cdvg87d5pc6u7" path="res://inventory_popup.gd" id="7_f52ns"]
+[ext_resource type="PackedScene" uid="uid://uelbk6uxmcic" path="res://encyclopedia_popup.tscn" id="10_mf81u"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_f52ns"]
+font_size = 30
+
+[sub_resource type="LabelSettings" id="LabelSettings_l5ukw"]
+font_size = 30
+
+[node name="MainGame" type="Control" unique_id=1307387472]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_yx7mw")
+
+[node name="MuseumView" type="Control" parent="." unique_id=349782092]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Background" type="TextureRect" parent="MuseumView" unique_id=1918673384]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_dugkq")
+expand_mode = 1
+
+[node name="GoMiningButton" type="Button" parent="MuseumView" unique_id=681704573]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 751.0
+offset_right = 396.0
+offset_bottom = 801.0
+theme_override_font_sizes/font_size = 30
+text = "광산으로 이동"
+
+[node name="GoDiggingButton" type="Button" parent="MuseumView" unique_id=1609478803]
+layout_mode = 0
+offset_left = 778.0
+offset_top = 745.0
+offset_right = 974.0
+offset_bottom = 795.0
+theme_override_font_sizes/font_size = 30
+text = "유물 발굴하기"
+
+[node name="GoldLabel" type="Label" parent="MuseumView" unique_id=1331679116]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -104.0
+offset_bottom = 23.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 30
+text = "소지 자금: ₩ 0"
+horizontal_alignment = 2
+
+[node name="DisplayStand1" type="TextureButton" parent="MuseumView" unique_id=31897148]
+layout_mode = 0
+offset_left = 319.0
+offset_top = 361.0
+offset_right = 1573.0
+offset_bottom = 1615.0
+scale = Vector2(0.1, 0.1)
+texture_normal = ExtResource("3_2pltu")
+script = ExtResource("4_2pltu")
+metadata/_edit_group_ = true
+
+[node name="ArtifactSprite" type="TextureRect" parent="MuseumView/DisplayStand1" unique_id=257003503]
+layout_mode = 0
+offset_left = 130.0
+offset_top = -290.0
+offset_right = 1139.9998
+offset_bottom = 419.99976
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="DisplayStand2" type="TextureButton" parent="MuseumView" unique_id=1278625844]
+layout_mode = 0
+offset_left = 322.0
+offset_top = 556.0
+offset_right = 1576.0
+offset_bottom = 1810.0
+scale = Vector2(0.1, 0.1)
+texture_normal = ExtResource("3_2pltu")
+script = ExtResource("5_4srsv")
+metadata/_edit_group_ = true
+
+[node name="ArtifactSprite" type="TextureRect" parent="MuseumView/DisplayStand2" unique_id=877378500]
+layout_mode = 0
+offset_left = 130.0
+offset_top = -290.0
+offset_right = 1139.9998
+offset_bottom = 419.99976
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="DisplayStand3" type="TextureButton" parent="MuseumView" unique_id=2072551114]
+layout_mode = 0
+offset_left = 564.0
+offset_top = 362.0
+offset_right = 1818.0
+offset_bottom = 1616.0
+scale = Vector2(0.1, 0.1)
+texture_normal = ExtResource("3_2pltu")
+script = ExtResource("6_mf81u")
+metadata/_edit_group_ = true
+
+[node name="ArtifactSprite" type="TextureRect" parent="MuseumView/DisplayStand3" unique_id=919107724]
+layout_mode = 0
+offset_left = 130.0
+offset_top = -290.0
+offset_right = 1139.9998
+offset_bottom = 419.99976
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PopularityLabel" type="Label" parent="MuseumView" unique_id=2066371807]
+layout_mode = 1
+offset_right = 40.0
+offset_bottom = 23.0
+text = "인기도"
+label_settings = SubResource("LabelSettings_f52ns")
+
+[node name="VisitorsLabel" type="Label" parent="MuseumView" unique_id=847517828]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 23.0
+grow_horizontal = 2
+text = "관객"
+label_settings = SubResource("LabelSettings_l5ukw")
+
+[node name="BookButton" type="TextureButton" parent="MuseumView" unique_id=909621304]
+layout_mode = 0
+offset_left = 1044.0
+offset_top = 52.0
+offset_right = 2298.0
+offset_bottom = 1306.0
+scale = Vector2(0.07, 0.07)
+texture_normal = ExtResource("7_02kkc")
+
+[node name="ArtifactDiggingScene" parent="." unique_id=941892353 instance=ExtResource("4_6bm6p")]
+visible = false
+layout_mode = 1
+
+[node name="OreMiningScene" parent="." unique_id=2052958896 instance=ExtResource("1_1oj5k")]
+visible = false
+layout_mode = 1
+
+[node name="InventoryPopup" type="Control" parent="." unique_id=532663942]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("7_f52ns")
+
+[node name="Panel" type="Panel" parent="InventoryPopup" unique_id=504863157]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -300.0
+offset_right = 300.0
+offset_bottom = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="InventoryPopup/Panel" unique_id=949775230]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -42.5
+offset_right = 42.5
+offset_bottom = 23.0
+grow_horizontal = 2
+text = "유물 리스트"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="InventoryPopup/Panel" unique_id=527134034]
+layout_mode = 0
+offset_left = 107.0
+offset_top = 101.5
+offset_right = 410.0
+offset_bottom = 410.0
+
+[node name="GridContainer" type="GridContainer" parent="InventoryPopup/Panel/ScrollContainer" unique_id=1570711082]
+layout_mode = 2
+columns = 3
+
+[node name="RemoveButton" type="Button" parent="InventoryPopup/Panel" unique_id=1701042970]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -31.0
+offset_right = 40.0
+grow_vertical = 0
+text = "해제"
+
+[node name="CloseButton" type="Button" parent="InventoryPopup/Panel" unique_id=179565498]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -31.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "닫기"
+
+[node name="EncyclopediaPopup" parent="." unique_id=84489521 instance=ExtResource("10_mf81u")]
+visible = false
+layout_mode = 1

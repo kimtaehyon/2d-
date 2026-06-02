@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://c5eiiv4mn1pq2"]
+
+[ext_resource type="Script" uid="uid://602h6p58olt2" path="res://dig_tile.gd" id="1_miwvk"]
+[ext_resource type="Texture2D" uid="uid://b18jej7800rsa" path="res://Asset/ChatGPT Image 2026년 5월 26일 오후 12_31_22.png" id="2_g7hqq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h0yrf"]
+atlas = ExtResource("2_g7hqq")
+region = Rect2(70, 320, 280, 309)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g7hqq"]
+atlas = ExtResource("2_g7hqq")
+region = Rect2(422, 320, 298, 309)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_et4cq"]
+atlas = ExtResource("2_g7hqq")
+region = Rect2(1167, 320, 297, 309)
+
+[node name="DigTile" type="TextureButton" unique_id=1034656398]
+custom_minimum_size = Vector2(100, 100)
+offset_right = 100.0
+offset_bottom = 100.0
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("1_miwvk")
+dirt_textures = Array[Texture2D]([SubResource("AtlasTexture_h0yrf"), SubResource("AtlasTexture_g7hqq"), SubResource("AtlasTexture_et4cq")])

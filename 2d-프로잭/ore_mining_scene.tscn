@@ -1,0 +1,175 @@
+[gd_scene format=3 uid="uid://bmb225s8678a0"]
+
+[ext_resource type="Texture2D" uid="uid://dva5d44pre77e" path="res://Asset/ChatGPT Image 2026년 5월 25일 오후 06_50_53.png" id="1_j7m67"]
+[ext_resource type="Texture2D" uid="uid://b1hpkm625i26y" path="res://Asset/스크린샷 2026-05-24 025638.png" id="2_7mbq3"]
+[ext_resource type="PackedScene" uid="uid://1hgm2hsubynt" path="res://coingain.tscn" id="2_d8qti"]
+[ext_resource type="Script" uid="uid://drtfa8uxsrxde" path="res://ore_area.gd" id="3_j7m67"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d8qti"]
+atlas = ExtResource("2_7mbq3")
+region = Rect2(0, 0, 307, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j7m67"]
+atlas = ExtResource("2_7mbq3")
+region = Rect2(307, 0, 307, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n8tyq"]
+atlas = ExtResource("2_7mbq3")
+region = Rect2(614, 0, 307, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lwa0j"]
+atlas = ExtResource("2_7mbq3")
+region = Rect2(921, 0, 307, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_50i8h"]
+atlas = ExtResource("2_7mbq3")
+region = Rect2(1228, 0, 307, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yr0uf"]
+atlas = ExtResource("2_7mbq3")
+region = Rect2(0, 341, 307, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kg31t"]
+atlas = ExtResource("2_7mbq3")
+region = Rect2(307, 341, 307, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_awgok"]
+atlas = ExtResource("2_7mbq3")
+region = Rect2(614, 341, 307, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_34ivl"]
+atlas = ExtResource("2_7mbq3")
+region = Rect2(921, 341, 307, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ggam1"]
+atlas = ExtResource("2_7mbq3")
+region = Rect2(1228, 341, 307, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iepym"]
+atlas = ExtResource("2_7mbq3")
+region = Rect2(0, 682, 307, 341)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7mbq3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d8qti")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j7m67")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n8tyq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lwa0j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_50i8h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yr0uf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kg31t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_awgok")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_34ivl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ggam1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iepym")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7mbq3"]
+size = Vector2(198.00002, 168.00002)
+
+[node name="OreMiningScene" type="Control" unique_id=2052958896]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Background" type="TextureRect" parent="." unique_id=2068688348]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_j7m67")
+expand_mode = 1
+
+[node name="OreArea" type="Area2D" parent="." unique_id=316271751]
+position = Vector2(576, 470)
+scale = Vector2(3, 3)
+script = ExtResource("3_j7m67")
+coingain_scene = ExtResource("2_d8qti")
+metadata/_edit_group_ = true
+
+[node name="OreSprite" type="AnimatedSprite2D" parent="OreArea" unique_id=934836671]
+scale = Vector2(0.98913044, 0.98)
+sprite_frames = SubResource("SpriteFrames_7mbq3")
+frame = 1
+frame_progress = 0.08265102
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="OreArea" unique_id=1405557065]
+position = Vector2(-1, -0.33332825)
+shape = SubResource("RectangleShape2D_7mbq3")
+
+[node name="RespawnTimer" type="Timer" parent="." unique_id=2003892528]
+wait_time = 1.5
+one_shot = true
+
+[node name="BackButton" type="Button" parent="." unique_id=1941916767]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -143.0
+offset_top = -50.0
+offset_right = 143.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 30
+text = "박물관으로 돌아가기"
+
+[node name="MineGoldLabel" type="Label" parent="." unique_id=1939142668]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 23.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 30
+text = "소지 금액"
+horizontal_alignment = 2
+
+[node name="guideLabel" type="Label" parent="." unique_id=1067805162]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -132.0
+offset_top = 75.0
+offset_right = 132.0
+offset_bottom = 117.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 30
+text = "광석을 클릭 하세요!"

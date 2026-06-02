@@ -1,0 +1,166 @@
+[gd_scene format=3 uid="uid://dpxrrpaila300"]
+
+[ext_resource type="Script" uid="uid://bxsd8ekbbpp7b" path="res://artifact_digging_scene.gd" id="1_03fi4"]
+[ext_resource type="PackedScene" uid="uid://c5eiiv4mn1pq2" path="res://dig_tile.tscn" id="1_pk88e"]
+[ext_resource type="Texture2D" uid="uid://48qxethrm5wo" path="res://Asset/ChatGPT Image 2026년 5월 27일 오후 10_57_36.png" id="2_dvq1d"]
+
+[node name="ArtifactDiggingScene" type="Control" unique_id=941892353]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_03fi4")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1052206843]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_dvq1d")
+expand_mode = 1
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=1642550977]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -258.0
+offset_top = -285.0
+offset_right = 258.0
+offset_bottom = 231.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 5
+
+[node name="DigTile1" parent="GridContainer" unique_id=1034656398 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile2" parent="GridContainer" unique_id=564560986 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile3" parent="GridContainer" unique_id=1775537308 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile4" parent="GridContainer" unique_id=1887200046 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile5" parent="GridContainer" unique_id=918756602 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile6" parent="GridContainer" unique_id=350570883 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile7" parent="GridContainer" unique_id=1265935534 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile8" parent="GridContainer" unique_id=539541739 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile9" parent="GridContainer" unique_id=1237736833 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile10" parent="GridContainer" unique_id=1903598758 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile11" parent="GridContainer" unique_id=1120009112 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile12" parent="GridContainer" unique_id=929544291 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile13" parent="GridContainer" unique_id=1690326621 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile14" parent="GridContainer" unique_id=611466156 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile15" parent="GridContainer" unique_id=1638373891 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile16" parent="GridContainer" unique_id=485931087 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile17" parent="GridContainer" unique_id=605028099 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile18" parent="GridContainer" unique_id=2044575108 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile19" parent="GridContainer" unique_id=2092946442 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile20" parent="GridContainer" unique_id=949010867 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile21" parent="GridContainer" unique_id=1867248615 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile22" parent="GridContainer" unique_id=609914358 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile23" parent="GridContainer" unique_id=589757566 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile24" parent="GridContainer" unique_id=1646331613 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="DigTile25" parent="GridContainer" unique_id=281622088 instance=ExtResource("1_pk88e")]
+layout_mode = 2
+
+[node name="TicketsLabel" type="Label" parent="." unique_id=916453168]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -202.0
+offset_top = 94.0
+offset_right = -11.0
+offset_bottom = 136.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 30
+text = "남은 발굴권: 5"
+horizontal_alignment = 2
+
+[node name="BuyTicketsButton" type="Button" parent="." unique_id=588374871]
+layout_mode = 0
+offset_left = 240.0
+offset_top = 721.0
+offset_right = 509.0
+offset_bottom = 771.0
+theme_override_font_sizes/font_size = 30
+text = "발굴권 구매 (₩200)"
+
+[node name="ResultLabel" type="Label" parent="." unique_id=284273211]
+layout_mode = 0
+offset_left = 58.0
+offset_top = 34.0
+offset_right = 131.0
+offset_bottom = 57.0
+theme_override_font_sizes/font_size = 30
+
+[node name="BackButton" type="Button" parent="." unique_id=329568141]
+layout_mode = 0
+offset_left = 637.0
+offset_top = 720.0
+offset_right = 923.0
+offset_bottom = 770.0
+theme_override_font_sizes/font_size = 30
+text = "박물관으로 돌아가기"
+
+[node name="DigGoldLabel" type="Label" parent="." unique_id=577419249]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 23.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 30
+text = "소지 금액"
+horizontal_alignment = 2

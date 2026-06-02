@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://uelbk6uxmcic"]
+
+[ext_resource type="Script" uid="uid://de5iifbyotc1f" path="res://encyclopedia_popup.gd" id="1_ndv72"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ndv72"]
+font_size = 20
+
+[node name="EncyclopediaPopup" type="Control" unique_id=84489521]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ndv72")
+
+[node name="Panel" type="Panel" parent="." unique_id=1096960872]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -450.0
+offset_top = -300.0
+offset_right = 450.0
+offset_bottom = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel" unique_id=537973112]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LeftPage" type="VBoxContainer" parent="Panel/HBoxContainer" unique_id=1010911365]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TitleLabel" type="Label" parent="Panel/HBoxContainer/LeftPage" unique_id=126970348]
+layout_mode = 2
+text = "유물 목록"
+label_settings = SubResource("LabelSettings_ndv72")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Panel/HBoxContainer/LeftPage" unique_id=1422314809]
+custom_minimum_size = Vector2(350, 400)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="GridContainer" type="GridContainer" parent="Panel/HBoxContainer/LeftPage/ScrollContainer" unique_id=1058448334]
+layout_mode = 2
+columns = 3
+
+[node name="RightPage" type="VBoxContainer" parent="Panel/HBoxContainer" unique_id=1464616648]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ArtifactBigSprite" type="TextureRect" parent="Panel/HBoxContainer/RightPage" unique_id=1723820749]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ArtifactNameLabel" type="Label" parent="Panel/HBoxContainer/RightPage" unique_id=316711811]
+layout_mode = 2
+
+[node name="DescriptionLabel" type="RichTextLabel" parent="Panel/HBoxContainer/RightPage" unique_id=1423633530]
+layout_mode = 2
+fit_content = true
+
+[node name="CloseButton" type="Button" parent="Panel" unique_id=1264705853]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -48.0
+offset_bottom = 36.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 20
+text = "닫기"

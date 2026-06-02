@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://1hgm2hsubynt"]
+
+[ext_resource type="Script" uid="uid://cq6jrr2j371mr" path="res://coingain.gd" id="1_atn78"]
+
+[node name="coingain" type="Label" unique_id=291899235]
+offset_right = 40.0
+offset_bottom = 23.0
+script = ExtResource("1_atn78")

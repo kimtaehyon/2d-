@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://ldn0jv7xeyri"]
+
+[ext_resource type="Script" uid="uid://cbivqa0gd4pb8" path="res://visitor.gd" id="1_y7e7f"]
+[ext_resource type="Texture2D" uid="uid://dwhaotv3bl1bf" path="res://Asset/characters2/boy_think.png" id="2_rp5fb"]
+[ext_resource type="Texture2D" uid="uid://d3ow85uqpkq3k" path="res://Asset/characters2/boy_front.png" id="3_3nhnw"]
+[ext_resource type="Texture2D" uid="uid://brw7uul0siy5" path="res://Asset/characters2/boy_walk1.png" id="4_164ah"]
+[ext_resource type="Texture2D" uid="uid://ckjetbk6sbiba" path="res://Asset/characters2/boy_walk2.png" id="5_4apku"]
+[ext_resource type="Texture2D" uid="uid://btil117y1av8c" path="res://Asset/characters2/girl_think.png" id="6_onejl"]
+[ext_resource type="Texture2D" uid="uid://bh3sc4ugbmvyb" path="res://Asset/characters2/girl_front.png" id="7_uj677"]
+[ext_resource type="Texture2D" uid="uid://b70xda2a5eqlt" path="res://Asset/characters2/girl_walk1.png" id="8_c7krs"]
+[ext_resource type="Texture2D" uid="uid://bhuxndprv46b1" path="res://Asset/characters2/girl_walk2.png" id="9_5ag44"]
+[ext_resource type="Texture2D" uid="uid://7di5shb3mto0" path="res://Asset/characters2/grandpa_think.png" id="10_ukuhh"]
+[ext_resource type="Texture2D" uid="uid://cie4hybndxakd" path="res://Asset/characters2/grandpa_front.png" id="11_o2sma"]
+[ext_resource type="Texture2D" uid="uid://bcsrjwid2pj" path="res://Asset/characters2/grandpa_walk1.png" id="12_paopu"]
+[ext_resource type="Texture2D" uid="uid://di05jkjop14c0" path="res://Asset/characters2/grandpa_walk2.png" id="13_gua55"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_58ocv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_rp5fb")
+}],
+"loop": true,
+"name": &"boy_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_3nhnw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_164ah")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_4apku")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_164ah")
+}],
+"loop": true,
+"name": &"boy_walk",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_onejl")
+}],
+"loop": true,
+"name": &"girl_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_uj677")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_c7krs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_5ag44")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_c7krs")
+}],
+"loop": true,
+"name": &"girl_walk",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_ukuhh")
+}],
+"loop": true,
+"name": &"grandpa_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_o2sma")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_paopu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_gua55")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_paopu")
+}],
+"loop": true,
+"name": &"grandpa_walk",
+"speed": 3.0
+}]
+
+[node name="Visitor" type="CharacterBody2D" unique_id=78428738]
+script = ExtResource("1_y7e7f")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1912318160]
+scale = Vector2(0.3, 0.3)
+sprite_frames = SubResource("SpriteFrames_58ocv")
+animation = &"grandpa_walk"
+frame_progress = 0.5460923
